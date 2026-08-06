@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">Museo Maya RA · Copán</string>
+
+    <string name="titulo_inicio">Museo Maya en Realidad Aumentada</string>
+    <string name="subtitulo_inicio">Figuras del Museo Regional de Arqueología Maya\nSanta Rosa de Copán, Honduras</string>
+    <string name="introduccion_inicio">
+        La civilización maya floreció en esta región durante más de mil años. El cercano sitio
+        arqueológico de Copán fue uno de los centros más importantes del período Clásico
+        (c. 426–820 d.C.), conocido por sus esculturas, estelas y textos jeroglíficos tallados
+        en piedra. Explora las figuras a continuación y actívalas en realidad aumentada para
+        verlas a tamaño real o agrandadas, como si estuvieran frente a ti.
+    </string>
+    <string name="boton_explorar">Explorar figuras</string>
+    <string name="boton_abrir_ra">Abrir cámara RA</string>
+
+    <string name="titulo_lista">Figuras del museo</string>
+
+    <string name="titulo_historia">Historia y contexto</string>
+    <string name="titulo_ficha_tecnica">Ficha técnica</string>
+    <string name="etiqueta_periodo">Período</string>
+    <string name="etiqueta_material">Material</string>
+    <string name="etiqueta_altura">Altura real</string>
+    <string name="etiqueta_procedencia">Procedencia</string>
+    <string name="boton_ver_ra">Ver en Realidad Aumentada</string>
+    <string name="formato_credito_foto">Foto: %1$s — %2$s (toca para ver la fuente)</string>
+
+    <string name="titulo_ra">Apunta la cámara a la ficha o fotografía de la figura</string>
+    <string name="texto_buscando_ra">Buscando la figura…</string>
+    <string name="prefijo_mostrando">Mostrando: </string>
+    <string name="boton_tamano_real">Tamaño real</string>
+    <string name="formato_agrandado">Agrandado ×%1$d</string>
+    <string name="motivo_permiso_camara">La cámara es necesaria para la experiencia de realidad aumentada.</string>
+    <string name="boton_permitir_camara">Permitir cámara</string>
+    <string name="texto_permiso_denegado">Sin acceso a la cámara no es posible mostrar las figuras en RA. Actívalo desde Ajustes.</string>
+    <string name="texto_no_compatible">Este dispositivo no es compatible con Servicios de Google Play para RA.</string>
+</resources>
