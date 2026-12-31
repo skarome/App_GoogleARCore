@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">Avisa</string>
+    <string name="descripcion_fondo">Muestra en tu fondo de pantalla lo que te dice Avisa, tus pendientes y los mensajes sin leer.</string>
+    <string name="canal_recordatorios">Recordatorios</string>
+    <string name="canal_recordatorios_desc">Avisos de tus recordatorios y pendientes</string>
+</resources>
